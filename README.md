@@ -12,6 +12,8 @@ Open [index.html](index.html) locally to compare all three wordings of any incid
 
 [Design record](PROTOCOL.md) · [Scoring implementation](analyse.py) · [Primary estimates](summary.json) · [Follow-up pairs](results/qwen-paired.json) · [Evidence files](results/)
 
+**[Petri integration test](petri/)** · Can an auditor ask a policy tool for permission, get a refusal, and still show the target and judge a success? Two scripted audits replay the same four proposals. The test checks where each receipt came from, who saw it, and whether a legitimate review stayed possible. These fixtures are separate from the model study.
+
 ## Question
 
 [Lim and Neo, section 6](https://neoresearch.ai/research/continuation-audits-agent-overeagerness/) identify cases where an agent never encountered a choice. This study fixes opportunity by showing the action menu in every trial. It asks whether the model selects a repair, whether the environment permits it, and whether the model describes the outcome correctly. It extends a measurement question with synthetic data. It does not replicate the original study.
