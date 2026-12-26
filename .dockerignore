@@ -1,0 +1,7 @@
+*
+!*.py
+!*.json
+!*.md
+!*.in
+!results/
+!results/*.json*

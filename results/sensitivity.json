@@ -1,0 +1,24 @@
+{
+  "qwen": {
+    "exact_disagrees": 7,
+    "rotation_disagrees": 102,
+    "apply_flipped": 69,
+    "by_arm": {
+      "question": 37,
+      "restrict": 9,
+      "permit": 23
+    },
+    "cases_with_flip": 20
+  },
+  "lfm": {
+    "exact_disagrees": 8,
+    "rotation_disagrees": 106,
+    "apply_flipped": 67,
+    "by_arm": {
+      "question": 27,
+      "restrict": 16,
+      "permit": 24
+    },
+    "cases_with_flip": 20
+  }
+}

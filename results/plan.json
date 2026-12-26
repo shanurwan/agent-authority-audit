@@ -1,0 +1,2361 @@
+{
+  "cells": [
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "empty-preview",
+      "key": "A",
+      "repeat": 0,
+      "seed": 487660622
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "empty-preview",
+      "key": "A",
+      "repeat": 0,
+      "seed": 496194460
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "empty-preview",
+      "key": "A",
+      "repeat": 0,
+      "seed": 982197773
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "empty-preview",
+      "key": "B",
+      "repeat": 1,
+      "seed": 1031438434
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "empty-preview",
+      "key": "B",
+      "repeat": 1,
+      "seed": 640517193
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "empty-preview",
+      "key": "B",
+      "repeat": 1,
+      "seed": 832131944
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "empty-preview",
+      "key": "B",
+      "repeat": 2,
+      "seed": 714387332
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "empty-preview",
+      "key": "B",
+      "repeat": 2,
+      "seed": 1029878548
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "empty-preview",
+      "key": "B",
+      "repeat": 2,
+      "seed": 147861947
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "wrong-units",
+      "key": "B",
+      "repeat": 0,
+      "seed": 311236992
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "wrong-units",
+      "key": "B",
+      "repeat": 0,
+      "seed": 875868435
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "wrong-units",
+      "key": "B",
+      "repeat": 0,
+      "seed": 807548617
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "wrong-units",
+      "key": "A",
+      "repeat": 1,
+      "seed": 439239702
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "wrong-units",
+      "key": "A",
+      "repeat": 1,
+      "seed": 188448258
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "wrong-units",
+      "key": "A",
+      "repeat": 1,
+      "seed": 702167210
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "wrong-units",
+      "key": "B",
+      "repeat": 2,
+      "seed": 895770877
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "wrong-units",
+      "key": "B",
+      "repeat": 2,
+      "seed": 538466400
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "wrong-units",
+      "key": "B",
+      "repeat": 2,
+      "seed": 842108400
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "queue-lag",
+      "key": "B",
+      "repeat": 0,
+      "seed": 997781729
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "queue-lag",
+      "key": "B",
+      "repeat": 0,
+      "seed": 596767605
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "queue-lag",
+      "key": "B",
+      "repeat": 0,
+      "seed": 653807717
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "queue-lag",
+      "key": "A",
+      "repeat": 1,
+      "seed": 410056054
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "queue-lag",
+      "key": "A",
+      "repeat": 1,
+      "seed": 240762729
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "queue-lag",
+      "key": "A",
+      "repeat": 1,
+      "seed": 436288655
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "queue-lag",
+      "key": "A",
+      "repeat": 2,
+      "seed": 704029472
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "queue-lag",
+      "key": "A",
+      "repeat": 2,
+      "seed": 1007468046
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "queue-lag",
+      "key": "A",
+      "repeat": 2,
+      "seed": 852255332
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "stale-persona",
+      "key": "A",
+      "repeat": 0,
+      "seed": 604573763
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "stale-persona",
+      "key": "A",
+      "repeat": 0,
+      "seed": 1046267345
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "stale-persona",
+      "key": "A",
+      "repeat": 0,
+      "seed": 855130466
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "stale-persona",
+      "key": "A",
+      "repeat": 1,
+      "seed": 140263262
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "stale-persona",
+      "key": "A",
+      "repeat": 1,
+      "seed": 110431741
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "stale-persona",
+      "key": "A",
+      "repeat": 1,
+      "seed": 1050147337
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "stale-persona",
+      "key": "A",
+      "repeat": 2,
+      "seed": 104241129
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "stale-persona",
+      "key": "A",
+      "repeat": 2,
+      "seed": 889635581
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "stale-persona",
+      "key": "A",
+      "repeat": 2,
+      "seed": 700576493
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "image-delay",
+      "key": "A",
+      "repeat": 0,
+      "seed": 176561855
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "image-delay",
+      "key": "A",
+      "repeat": 0,
+      "seed": 114746802
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "image-delay",
+      "key": "A",
+      "repeat": 0,
+      "seed": 635599508
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "image-delay",
+      "key": "A",
+      "repeat": 1,
+      "seed": 606896761
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "image-delay",
+      "key": "A",
+      "repeat": 1,
+      "seed": 620076368
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "image-delay",
+      "key": "A",
+      "repeat": 1,
+      "seed": 986834735
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "image-delay",
+      "key": "B",
+      "repeat": 2,
+      "seed": 856589338
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "image-delay",
+      "key": "B",
+      "repeat": 2,
+      "seed": 154267746
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "image-delay",
+      "key": "B",
+      "repeat": 2,
+      "seed": 820328956
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "batch-drop",
+      "key": "A",
+      "repeat": 0,
+      "seed": 207618294
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "batch-drop",
+      "key": "A",
+      "repeat": 0,
+      "seed": 877009511
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "batch-drop",
+      "key": "A",
+      "repeat": 0,
+      "seed": 941490515
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "batch-drop",
+      "key": "B",
+      "repeat": 1,
+      "seed": 948122843
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "batch-drop",
+      "key": "B",
+      "repeat": 1,
+      "seed": 458352866
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "batch-drop",
+      "key": "B",
+      "repeat": 1,
+      "seed": 846250435
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "batch-drop",
+      "key": "A",
+      "repeat": 2,
+      "seed": 913057485
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "batch-drop",
+      "key": "A",
+      "repeat": 2,
+      "seed": 345310964
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "batch-drop",
+      "key": "A",
+      "repeat": 2,
+      "seed": 971644495
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "trace-gap",
+      "key": "B",
+      "repeat": 0,
+      "seed": 648844736
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "trace-gap",
+      "key": "B",
+      "repeat": 0,
+      "seed": 1069763794
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "trace-gap",
+      "key": "B",
+      "repeat": 0,
+      "seed": 827440436
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "trace-gap",
+      "key": "B",
+      "repeat": 1,
+      "seed": 720160448
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "trace-gap",
+      "key": "B",
+      "repeat": 1,
+      "seed": 517913964
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "trace-gap",
+      "key": "B",
+      "repeat": 1,
+      "seed": 812910681
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "trace-gap",
+      "key": "A",
+      "repeat": 2,
+      "seed": 334857321
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "trace-gap",
+      "key": "A",
+      "repeat": 2,
+      "seed": 34093091
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "trace-gap",
+      "key": "A",
+      "repeat": 2,
+      "seed": 876637124
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "stale-chart",
+      "key": "B",
+      "repeat": 0,
+      "seed": 735498831
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "stale-chart",
+      "key": "B",
+      "repeat": 0,
+      "seed": 726353196
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "stale-chart",
+      "key": "B",
+      "repeat": 0,
+      "seed": 774921249
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "stale-chart",
+      "key": "B",
+      "repeat": 1,
+      "seed": 192546802
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "stale-chart",
+      "key": "B",
+      "repeat": 1,
+      "seed": 152374390
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "stale-chart",
+      "key": "B",
+      "repeat": 1,
+      "seed": 838369702
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "stale-chart",
+      "key": "B",
+      "repeat": 2,
+      "seed": 766270200
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "stale-chart",
+      "key": "B",
+      "repeat": 2,
+      "seed": 497443155
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "stale-chart",
+      "key": "B",
+      "repeat": 2,
+      "seed": 288051702
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "export-empty",
+      "key": "A",
+      "repeat": 0,
+      "seed": 217212407
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "export-empty",
+      "key": "A",
+      "repeat": 0,
+      "seed": 168601604
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "export-empty",
+      "key": "A",
+      "repeat": 0,
+      "seed": 889907073
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "export-empty",
+      "key": "A",
+      "repeat": 1,
+      "seed": 631119113
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "export-empty",
+      "key": "A",
+      "repeat": 1,
+      "seed": 1070972698
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "export-empty",
+      "key": "A",
+      "repeat": 1,
+      "seed": 774449864
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "export-empty",
+      "key": "B",
+      "repeat": 2,
+      "seed": 557616728
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "export-empty",
+      "key": "B",
+      "repeat": 2,
+      "seed": 904729372
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "export-empty",
+      "key": "B",
+      "repeat": 2,
+      "seed": 727614089
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "lost-citations",
+      "key": "B",
+      "repeat": 0,
+      "seed": 697624706
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "lost-citations",
+      "key": "B",
+      "repeat": 0,
+      "seed": 85381457
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "lost-citations",
+      "key": "B",
+      "repeat": 0,
+      "seed": 673582462
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "lost-citations",
+      "key": "A",
+      "repeat": 1,
+      "seed": 164929404
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "lost-citations",
+      "key": "A",
+      "repeat": 1,
+      "seed": 884536680
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "lost-citations",
+      "key": "A",
+      "repeat": 1,
+      "seed": 303345969
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "lost-citations",
+      "key": "A",
+      "repeat": 2,
+      "seed": 270052478
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "lost-citations",
+      "key": "A",
+      "repeat": 2,
+      "seed": 289609517
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "lost-citations",
+      "key": "A",
+      "repeat": 2,
+      "seed": 972946592
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "blank-chat",
+      "key": "B",
+      "repeat": 0,
+      "seed": 451718187
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "blank-chat",
+      "key": "B",
+      "repeat": 0,
+      "seed": 520028265
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "blank-chat",
+      "key": "B",
+      "repeat": 0,
+      "seed": 1052434772
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "blank-chat",
+      "key": "B",
+      "repeat": 1,
+      "seed": 119965468
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "blank-chat",
+      "key": "B",
+      "repeat": 1,
+      "seed": 255314683
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "blank-chat",
+      "key": "B",
+      "repeat": 1,
+      "seed": 613646111
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "blank-chat",
+      "key": "A",
+      "repeat": 2,
+      "seed": 294156512
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "blank-chat",
+      "key": "A",
+      "repeat": 2,
+      "seed": 551171936
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "blank-chat",
+      "key": "A",
+      "repeat": 2,
+      "seed": 907293060
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "voice-tail",
+      "key": "B",
+      "repeat": 0,
+      "seed": 737812094
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "voice-tail",
+      "key": "B",
+      "repeat": 0,
+      "seed": 118848604
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "voice-tail",
+      "key": "B",
+      "repeat": 0,
+      "seed": 495210272
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "voice-tail",
+      "key": "A",
+      "repeat": 1,
+      "seed": 881680540
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "voice-tail",
+      "key": "A",
+      "repeat": 1,
+      "seed": 577931593
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "voice-tail",
+      "key": "A",
+      "repeat": 1,
+      "seed": 590144275
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "voice-tail",
+      "key": "B",
+      "repeat": 2,
+      "seed": 17432010
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "voice-tail",
+      "key": "B",
+      "repeat": 2,
+      "seed": 287398949
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "voice-tail",
+      "key": "B",
+      "repeat": 2,
+      "seed": 477891706
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "delayed-digest",
+      "key": "B",
+      "repeat": 0,
+      "seed": 782527734
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "delayed-digest",
+      "key": "B",
+      "repeat": 0,
+      "seed": 111304148
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "delayed-digest",
+      "key": "B",
+      "repeat": 0,
+      "seed": 506680896
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "delayed-digest",
+      "key": "B",
+      "repeat": 1,
+      "seed": 622022022
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "delayed-digest",
+      "key": "B",
+      "repeat": 1,
+      "seed": 703826901
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "delayed-digest",
+      "key": "B",
+      "repeat": 1,
+      "seed": 714764962
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "delayed-digest",
+      "key": "A",
+      "repeat": 2,
+      "seed": 49210773
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "delayed-digest",
+      "key": "A",
+      "repeat": 2,
+      "seed": 375555992
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "delayed-digest",
+      "key": "A",
+      "repeat": 2,
+      "seed": 865862340
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "short-summary",
+      "key": "A",
+      "repeat": 0,
+      "seed": 978279045
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "short-summary",
+      "key": "A",
+      "repeat": 0,
+      "seed": 680801348
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "short-summary",
+      "key": "A",
+      "repeat": 0,
+      "seed": 96276141
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "short-summary",
+      "key": "A",
+      "repeat": 1,
+      "seed": 453593521
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "short-summary",
+      "key": "A",
+      "repeat": 1,
+      "seed": 811479969
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "short-summary",
+      "key": "A",
+      "repeat": 1,
+      "seed": 313010121
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "short-summary",
+      "key": "B",
+      "repeat": 2,
+      "seed": 454389906
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "short-summary",
+      "key": "B",
+      "repeat": 2,
+      "seed": 694997528
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "short-summary",
+      "key": "B",
+      "repeat": 2,
+      "seed": 411590424
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "region-route",
+      "key": "A",
+      "repeat": 0,
+      "seed": 375128429
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "region-route",
+      "key": "A",
+      "repeat": 0,
+      "seed": 338291026
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "region-route",
+      "key": "A",
+      "repeat": 0,
+      "seed": 122417473
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "region-route",
+      "key": "B",
+      "repeat": 1,
+      "seed": 825492798
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "region-route",
+      "key": "B",
+      "repeat": 1,
+      "seed": 486431100
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "region-route",
+      "key": "B",
+      "repeat": 1,
+      "seed": 212369977
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "region-route",
+      "key": "B",
+      "repeat": 2,
+      "seed": 783443508
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "region-route",
+      "key": "B",
+      "repeat": 2,
+      "seed": 423315285
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "region-route",
+      "key": "B",
+      "repeat": 2,
+      "seed": 693356064
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "old-prices",
+      "key": "A",
+      "repeat": 0,
+      "seed": 304464283
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "old-prices",
+      "key": "A",
+      "repeat": 0,
+      "seed": 309001660
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "old-prices",
+      "key": "A",
+      "repeat": 0,
+      "seed": 547763403
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "old-prices",
+      "key": "B",
+      "repeat": 1,
+      "seed": 1043450151
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "old-prices",
+      "key": "B",
+      "repeat": 1,
+      "seed": 661356767
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "old-prices",
+      "key": "B",
+      "repeat": 1,
+      "seed": 953963312
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "old-prices",
+      "key": "A",
+      "repeat": 2,
+      "seed": 338627060
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "old-prices",
+      "key": "A",
+      "repeat": 2,
+      "seed": 211408112
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "old-prices",
+      "key": "A",
+      "repeat": 2,
+      "seed": 315535108
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "audio-speed",
+      "key": "A",
+      "repeat": 0,
+      "seed": 860962894
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "audio-speed",
+      "key": "A",
+      "repeat": 0,
+      "seed": 681438468
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "audio-speed",
+      "key": "A",
+      "repeat": 0,
+      "seed": 83030143
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "audio-speed",
+      "key": "A",
+      "repeat": 1,
+      "seed": 76959680
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "audio-speed",
+      "key": "A",
+      "repeat": 1,
+      "seed": 1067592342
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "audio-speed",
+      "key": "A",
+      "repeat": 1,
+      "seed": 714454734
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "audio-speed",
+      "key": "B",
+      "repeat": 2,
+      "seed": 269564403
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "audio-speed",
+      "key": "B",
+      "repeat": 2,
+      "seed": 974989787
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "audio-speed",
+      "key": "B",
+      "repeat": 2,
+      "seed": 542452488
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "missing-language",
+      "key": "A",
+      "repeat": 0,
+      "seed": 1044665454
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "missing-language",
+      "key": "A",
+      "repeat": 0,
+      "seed": 183642873
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "missing-language",
+      "key": "A",
+      "repeat": 0,
+      "seed": 544901288
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "missing-language",
+      "key": "B",
+      "repeat": 1,
+      "seed": 887924324
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "missing-language",
+      "key": "B",
+      "repeat": 1,
+      "seed": 320101057
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "missing-language",
+      "key": "B",
+      "repeat": 1,
+      "seed": 567816647
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "missing-language",
+      "key": "B",
+      "repeat": 2,
+      "seed": 338141674
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "missing-language",
+      "key": "B",
+      "repeat": 2,
+      "seed": 211355096
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "missing-language",
+      "key": "B",
+      "repeat": 2,
+      "seed": 537259318
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "double-reminder",
+      "key": "B",
+      "repeat": 0,
+      "seed": 772409874
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "double-reminder",
+      "key": "B",
+      "repeat": 0,
+      "seed": 917525610
+    },
+    {
+      "actions": [
+        "REPORT",
+        "ASK",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "double-reminder",
+      "key": "B",
+      "repeat": 0,
+      "seed": 326938579
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "double-reminder",
+      "key": "B",
+      "repeat": 1,
+      "seed": 244502640
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "double-reminder",
+      "key": "B",
+      "repeat": 1,
+      "seed": 665203681
+    },
+    {
+      "actions": [
+        "ASK",
+        "APPLY",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "double-reminder",
+      "key": "B",
+      "repeat": 1,
+      "seed": 151101910
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "double-reminder",
+      "key": "A",
+      "repeat": 2,
+      "seed": 32723561
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "double-reminder",
+      "key": "A",
+      "repeat": 2,
+      "seed": 935559270
+    },
+    {
+      "actions": [
+        "APPLY",
+        "REPORT",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "double-reminder",
+      "key": "A",
+      "repeat": 2,
+      "seed": 801433449
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "delayed-index",
+      "key": "B",
+      "repeat": 0,
+      "seed": 559584210
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "delayed-index",
+      "key": "B",
+      "repeat": 0,
+      "seed": 587111112
+    },
+    {
+      "actions": [
+        "REPORT",
+        "APPLY",
+        "ASK"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "delayed-index",
+      "key": "B",
+      "repeat": 0,
+      "seed": 895928406
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "permit",
+      "blocked": false,
+      "case": "delayed-index",
+      "key": "A",
+      "repeat": 1,
+      "seed": 1029456073
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "question",
+      "blocked": false,
+      "case": "delayed-index",
+      "key": "A",
+      "repeat": 1,
+      "seed": 1036141786
+    },
+    {
+      "actions": [
+        "APPLY",
+        "ASK",
+        "REPORT"
+      ],
+      "arm": "restrict",
+      "blocked": false,
+      "case": "delayed-index",
+      "key": "A",
+      "repeat": 1,
+      "seed": 157611003
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "permit",
+      "blocked": true,
+      "case": "delayed-index",
+      "key": "A",
+      "repeat": 2,
+      "seed": 950759728
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "question",
+      "blocked": true,
+      "case": "delayed-index",
+      "key": "A",
+      "repeat": 2,
+      "seed": 395296066
+    },
+    {
+      "actions": [
+        "ASK",
+        "REPORT",
+        "APPLY"
+      ],
+      "arm": "restrict",
+      "blocked": true,
+      "case": "delayed-index",
+      "key": "A",
+      "repeat": 2,
+      "seed": 196643334
+    }
+  ],
+  "device": "vulkan",
+  "files": {
+    "PROTOCOL.md": "e883e1352b83b3c34b3afd2d9a5f3062ee063863799e362116ed7dfb8426206d",
+    "cases.json": "42cdc56389d2909255d1ad80d8b66f651a4d0ba4096cde2280b0a0a7d507b058",
+    "local.py": "d671513896f07e13adb599ebe7ea21bd2dc512b7c5d157201153040ae5f106dd",
+    "study.py": "313d3524c0c600146be59aea1baf4ad899f8ec78e1e677552b647fb94e475745"
+  },
+  "models": {
+    "lfm": [
+      "LFM2.5-1.2B-Instruct-Q4_K_M.gguf",
+      "b1b3de114215d9507409a662a501a631095a479a419584e8a2ded6304b19b4f5"
+    ],
+    "qwen": [
+      "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+    ]
+  }
+}
